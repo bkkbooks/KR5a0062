@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5a0062/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5a0062/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 元始天王歡樂經
+  date: '2015-08-28 23:35:31.912617'
+  source:
+    repository: kanripo
+    path: KR5a0062
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5a0062_000-HFL.yaml, hash: 'sha256:1287f970324ff64d4d9c2d10aa71242f3e8bcfc0c13084ff17fa5c62fdf68902'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5a0062_000-HFL.markers.yaml, hash: 'sha256:bcd04d2e9e51d3c25c7ab355536fa7e16ecaca7aa8441d3e7b9654056473db96'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5a0062_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 4864
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:4faf5c7c66bf45c4c181c3cf396c0455e1b3a2b203de4b55a517a0046e672e61
